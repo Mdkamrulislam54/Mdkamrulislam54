@@ -82,23 +82,14 @@ Data Analyst with an MSc in Statistics and hands-on experience turning large dat
 
 ### Education
 
-**MSc, Statistics** — Begum Rokeya University, Rangpur · 2021
-**BSc, Statistics** — Begum Rokeya University, Rangpur · 2020
+- **MSc, Statistics** — Begum Rokeya University, Rangpur · 2021
+- **BSc, Statistics** — Begum Rokeya University, Rangpur · 2020
 
 ### Certifications
 
 - Data Analytics & Power BI Career Path — Interactive Cares (2025)
 - Mastering SQL with BigQuery & Metabase — Interactive Cares (2025)
 - Analyzing & Visualizing Data with Microsoft Power BI — 365 Data Science
-
-### GitHub activity
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mdkamrulislam54&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mdkamrulislam54&layout=compact&hide_border=true&theme=tokyonight&langs_count=8)
-
-</div>
 
 ---
 
