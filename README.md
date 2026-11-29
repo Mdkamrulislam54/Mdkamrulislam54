@@ -1,142 +1,111 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=F85149&center=true&vCenter=true&width=940&lines=Hi%2C+I'm+Kamrul+Islam;Data+Analyst;Turning+Data+into+Insights;Power+BI+%7C+Python+%7C+SQL+Server+%7C+Azure" alt="Typing SVG" />
-</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mdkamrulislam54&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+# Md. Kamrul Islam
 
----
+**Data Analyst · Business Intelligence**
 
-## 🚀 About Me
+Dhaka, Bangladesh · Open to Data Analyst, BI and Data Warehousing roles
 
-I'm a **Market Researcher & Data Analyst** with a strong foundation in **Statistics** and proven expertise in **Data Analytics**. Currently working as an **Assistant Officer, Market Research** at **Akij Resource Ltd**, where I leverage analytical expertise to drive data-driven decision-making and strategic business insights.
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B7A5B?style=flat-square&logo=googlechrome&logoColor=white)](https://mdkamrulislam54.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdkamrulislam665/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kamrulislamsajib65@gmail.com)
 
-🔍 I specialize in transforming raw data into actionable insights through statistical analysis, database management, and interactive dashboards. My passion lies in uncovering customer behavior patterns and automating workflows to streamline business operations.
-
-📊 **What I Do:**
-- Conduct market research and competitive analysis
-- Build interactive dashboards and data visualizations
-- Perform statistical analysis (EDA, A/B Testing, Hypothesis Testing)
-- Develop machine learning models for predictive analytics
-- Automate data pipelines and workflows
-
----
-
-## 💼 Work Experience
-
-**Assistant Officer, Market Research** | **Akij Resource Ltd** | *Jan 2025 - Present*
-- 📊 Conduct surveys, interviews, and analyze market trends using statistical tools
-- 🗄️ Maintain and optimize SQL databases for storing and querying market data
-- 📈 Build interactive dashboards using Power BI to visualize key metrics
-- 🔍 Monitor competitors, industry trends, and market positioning
-- ⚙️ Automated data pipelines using N8N to streamline reporting operations
-
----
-
-## 🎓 Education
-
-**Master of Science in Statistics** | Begum Rokeya University, Rangpur | *June 2021*
-
-**Bachelor of Science in Statistics** | Begum Rokeya University, Rangpur | *April 2020*
-
----
-
-## 💻 Technical Skills
-
-### Programming & Query Languages
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Data Visualization & BI Tools
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-### Databases & Cloud
-![Google BigQuery](https://img.shields.io/badge/-BigQuery-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-### Statistical & ML Tools
-- **Statistical Analysis:** EDA, A/B Testing, Hypothesis Testing
-- **Machine Learning:** Linear Regression, Logistic Regression, K-Means Clustering, Random Forest
-
----
-
-## 🚀 Featured Projects
-
-### 📊 [Hospitality Domain Dashboard using Power BI](https://github.com/Mdkamrulislam54/Hospitality-Domain-dashboard)
-Built an interactive dashboard using Power BI to analyze Atliq Hospitality Domain dataset with data cleaning and DAX calculations.
-
-### 🛍️ [Customer Behaviour with RFM Segmentation](https://github.com/Mdkamrulislam54/RFM-Segmentation)
-Unlock customer behavior patterns through RFM analysis using MySQL to segment customers based on Recency, Frequency, and Monetary values.
-
-### 📈 [Customer Cohort Analysis](https://github.com/Mdkamrulislam54/Customer-Cohort-Analysis-using-MySQL)
-Analyzed Customer Retention, Churn Rate, and Customer Lifetime Value using MySQL for strategic business decisions.
-
-### 🤖 [Bank Churn Customer Prediction](https://github.com/Mdkamrulislam54/Logistic-Regression-and-Random-Forest-Classifier-for-Bank-Churn-Customer-Prediction)
-Developed Logistic Regression and Random Forest Classifier models to predict bank customer churn with data cleaning and exploration.
-
-### 🎯 [Bank Customer Segmentation](https://github.com/Mdkamrulislam54/Unsupervised-Learning--Bank-Customer-Segmentation-using-KMeans-Clustering)
-Segmented bank customers using K-Means Clustering and recommended potential new products/services for each segment.
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mdkamrulislam54&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mdkamrulislam54&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mdkamrulislam54&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
-## 🎓 Certifications
+Data Analyst with an MSc in Statistics and hands-on experience turning large datasets into decision-ready dashboards, forecasts and automated reporting. Skilled in SQL, Python, Power BI and data warehousing, with practical experience building Medallion-architecture ETL pipelines and predictive churn and lifetime-value models. Track record of governed analytics on market share, pricing and competitive positioning, with recurring reporting automated in n8n.
 
-✅ **Data Analytics and Power BI Career Path** - Interactive Cares  
-✅ **Analyzing and Visualizing Data with Microsoft Power BI** - 365 Data Science  
-✅ **Advanced SQL** - 365 Data Science
+### Focus
 
----
+- **Data warehousing & ETL** — Medallion architecture (Bronze → Silver → Gold), star-schema modelling, stored procedures, Power Query, validation and reconciliation across source systems.
+- **Business intelligence** — 10+ Power BI dashboards with advanced DAX for market share, pricing and sales KPIs, used in weekly leadership reviews.
+- **Machine learning** — gradient boosting for client churn and lifetime value, K-means segmentation, ARIMA/SARIMA forecasting.
+- **Automation** — n8n workflows that schedule data refresh and report delivery, removing manual handoffs.
 
-## 📫 Connect with Me
+### Toolkit
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mdkamrulislam665" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Mdkamrulislam54" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://mdkamrulislam54.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:kamrulislamsajib65@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+**Languages & querying**
 
-<p align="center">
-  <a href="tel:+8801737887665">
-    <img src="https://img.shields.io/badge/Phone-+880%201737887665-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
-  </a>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-4479A1?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square)
 
----
+**Business intelligence**
 
-## 💼 Open for Opportunities
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-1F6FEB?style=flat-square)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-I'm actively seeking opportunities in **Data Analytics**, **Market Research**, and **Business Intelligence** roles. Feel free to reach out for collaborations or opportunities!
+**Data platforms**
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
+
+**Machine learning & statistics**
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-3B7A57?style=flat-square)
+
+**Automation & tooling**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+### Selected projects
+
+- **[Client Lifetime Value Forecasting](https://github.com/Mdkamrulislam54/The-Client-Lifetime-Value-LTV-forecasting-model)** — gradient-boosting regressor that forecasts each client's future commission and tiers 1,600+ clients Platinum → Bronze by predicted value. `Python` `scikit-learn`
+- **[Client Churn & Dormancy Prediction](https://github.com/Mdkamrulislam54/Client-Churn-Dormancy-Prediction)** — gradient-boosting classifier that flags clients at risk of dormancy and returns a ranked, risk-banded outreach list. `Python` `scikit-learn`
+- **[Enterprise Sales Data Warehouse](https://github.com/Mdkamrulislam54/sql_data_warehouse_project)** — end-to-end Medallion warehouse in T-SQL: CRM and ERP sources → Bronze/Silver/Gold → star-schema sales mart, with ETL and data quality checks. `SQL Server` `T-SQL` `ETL`
+- **[ARIMA & SARIMA Forecast Comparison](https://github.com/Mdkamrulislam54/Mdkamrulislam54-Time-Series-Analysis-using-SARIMA)** — full Box–Jenkins workflow on twelve years of monthly passenger data, from stationarity tests to model diagnostics. `Python` `statsmodels`
+- **[Customer Cohort Analysis](https://github.com/Mdkamrulislam54/Customer-Cohort-Analysis-using-MySQL)** — retention, churn rate, average spend and lifetime value by first-purchase cohort in MySQL, with Power BI views. `MySQL` `Power BI`
+- **[RFM Customer Segmentation](https://github.com/Mdkamrulislam54/RFM-SEGMENTATION)** — recency, frequency and monetary scoring in SQL quintiles, mapping each segment to a retention or win-back action. `MySQL`
+- **[AtliQ Hospitality Dashboard](https://github.com/Mdkamrulislam54/Hospitality-Domain-dashboard)** — two Power BI reports on revenue, occupancy, ADR and RevPAR across cities, room classes and booking platforms. `Power BI` `DAX`
+- **[Bank Customer Segmentation](https://github.com/Mdkamrulislam54/Unsupervised-Learning--Bank-Customer-Segmentation-using-KMeans-Clustering)** — K-means with PCA on banking behaviour, profiling four segments with a recommended product per group. `Python` `scikit-learn`
+
+**[All repositories →](https://github.com/Mdkamrulislam54?tab=repositories)**
+
+### Experience
+
+**Assistant Officer, Data Analyst** · Akij Resource Ltd. — Business Intelligence
+*Tejgaon, Dhaka · Jan 2025 – Present*
+
+- Design and maintain 10+ Power BI dashboards with advanced DAX measures tracking market share, pricing and sales KPIs across product categories — the reporting behind weekly leadership business reviews.
+- Build and optimise data pipelines in Python, Power Query and SQL for large-scale market and import datasets, cutting manual data-preparation time by an estimated 30%.
+- Automate recurring data and reporting workflows with n8n, reducing manual reporting effort by roughly 40% and improving on-time delivery.
+- Develop demand and sales forecasting models with time-series analysis and machine learning, plus validation and reconciliation across source systems.
+
+### Education
+
+**MSc, Statistics** — Begum Rokeya University, Rangpur · 2021
+**BSc, Statistics** — Begum Rokeya University, Rangpur · 2020
+
+### Certifications
+
+- Data Analytics & Power BI Career Path — Interactive Cares (2025)
+- Mastering SQL with BigQuery & Metabase — Interactive Cares (2025)
+- Analyzing & Visualizing Data with Microsoft Power BI — 365 Data Science
+
+### GitHub activity
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mdkamrulislam54&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mdkamrulislam54&layout=compact&hide_border=true&theme=tokyonight&langs_count=8)
+
+</div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+
+**Portfolio:** [mdkamrulislam54.github.io](https://mdkamrulislam54.github.io) · **LinkedIn:** [in/mdkamrulislam665](https://www.linkedin.com/in/mdkamrulislam665/) · **Email:** [kamrulislamsajib65@gmail.com](mailto:kamrulislamsajib65@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=Mdkamrulislam54&label=Profile%20views&color=059669&style=flat-square)
+
 </div>
