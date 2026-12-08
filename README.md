@@ -73,7 +73,7 @@ Data Analyst with an MSc in Statistics and hands-on experience turning large dat
 ### Experience
 
 **Assistant Officer, Data Analyst** · Akij Resource Ltd. — Business Intelligence
-*Tejgaon, Dhaka · 01/01/2025 — 07/12/2026*
+*Tejgaon, Dhaka · 21/01/2025 — Present*
 
 - Design and maintain 10+ Power BI dashboards with advanced DAX measures tracking market share, pricing and sales KPIs across product categories — the reporting behind weekly leadership business reviews.
 - Build and optimise data pipelines in Python, Power Query and SQL for large-scale market and import datasets, cutting manual data-preparation time by an estimated 30%.
@@ -81,11 +81,6 @@ Data Analyst with an MSc in Statistics and hands-on experience turning large dat
 - Run competitive and market analysis — competitor pricing, positioning and import trends — to inform pricing and demand decisions.
 - Develop demand and sales forecasting models with time-series analysis and machine learning to strengthen inventory planning and business strategy.
 - Implement data validation, reconciliation and quality checks across source systems, keeping downstream analytics reliable.
-
-**Officer, Data Analyst** · Mondol Group — BI
-*Khilkhet · 08/12/2026 — Present*
-
-- SQL, Power BI, DAX, Python, n8n
 
 ### Education
 
