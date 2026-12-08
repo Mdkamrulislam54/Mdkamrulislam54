@@ -4,9 +4,9 @@
 
 **Data Analyst · Business Intelligence**
 
-Dhaka, Bangladesh · Open to Data Analyst, BI and Data Warehousing roles
+Dhaka, Bangladesh · Open to Data Analyst, BI & Data Warehousing roles
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0B7A5B?style=flat-square&logo=googlechrome&logoColor=white)](https://mdkamrulislam54.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B7A5B?style=flat-square&logo=googlechrome&logoColor=white)](https://mdkamrulislam54.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdkamrulislam665/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kamrulislamsajib65@gmail.com)
 
@@ -40,7 +40,7 @@ Data Analyst with an MSc in Statistics and hands-on experience turning large dat
 
 **Data platforms**
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![SQL Server (SSMS)](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
@@ -54,7 +54,7 @@ Data Analyst with an MSc in Statistics and hands-on experience turning large dat
 **Automation & tooling**
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Git & GitHub](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ### Selected projects
@@ -77,13 +77,15 @@ Data Analyst with an MSc in Statistics and hands-on experience turning large dat
 
 - Design and maintain 10+ Power BI dashboards with advanced DAX measures tracking market share, pricing and sales KPIs across product categories — the reporting behind weekly leadership business reviews.
 - Build and optimise data pipelines in Python, Power Query and SQL for large-scale market and import datasets, cutting manual data-preparation time by an estimated 30%.
-- Automate recurring data and reporting workflows with n8n, reducing manual reporting effort by roughly 40% and improving on-time delivery.
-- Develop demand and sales forecasting models with time-series analysis and machine learning, plus validation and reconciliation across source systems.
+- Automate recurring data and reporting workflows with n8n, reducing manual reporting effort by roughly 40% and improving on-time delivery across teams.
+- Run competitive and market analysis — competitor pricing, positioning and import trends — to inform pricing and demand decisions.
+- Develop demand and sales forecasting models with time-series analysis and machine learning to strengthen inventory planning and business strategy.
+- Implement data validation, reconciliation and quality checks across source systems, keeping downstream analytics reliable.
 
 ### Education
 
-- **MSc, Statistics** — Begum Rokeya University, Rangpur · 2021
-- **BSc, Statistics** — Begum Rokeya University, Rangpur · 2020
+- **MSc, Statistics** — Begum Rokeya University, Rangpur · June 2021
+- **BSc, Statistics** — Begum Rokeya University, Rangpur · April 2020
 
 ### Certifications
 
@@ -95,7 +97,7 @@ Data Analyst with an MSc in Statistics and hands-on experience turning large dat
 
 <div align="center">
 
-**Portfolio:** [mdkamrulislam54.github.io](https://mdkamrulislam54.github.io) · **LinkedIn:** [in/mdkamrulislam665](https://www.linkedin.com/in/mdkamrulislam665/) · **Email:** [kamrulislamsajib65@gmail.com](mailto:kamrulislamsajib65@gmail.com)
+**Portfolio:** [mdkamrulislam54.github.io](https://mdkamrulislam54.github.io/) · **LinkedIn:** [in/mdkamrulislam665](https://www.linkedin.com/in/mdkamrulislam665/) · **Email:** [kamrulislamsajib65@gmail.com](mailto:kamrulislamsajib65@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Mdkamrulislam54&label=Profile%20views&color=059669&style=flat-square)
 
