@@ -73,7 +73,7 @@ Data Analyst with an MSc in Statistics and hands-on experience turning large dat
 ### Experience
 
 **Assistant Officer, Data Analyst** · Akij Resource Ltd. — Business Intelligence
-*Tejgaon, Dhaka · Jan 2025 — Present*
+*Tejgaon, Dhaka · 01/01/2025 — Present*
 
 - Design and maintain 10+ Power BI dashboards with advanced DAX measures tracking market share, pricing and sales KPIs across product categories — the reporting behind weekly leadership business reviews.
 - Build and optimise data pipelines in Python, Power Query and SQL for large-scale market and import datasets, cutting manual data-preparation time by an estimated 30%.
